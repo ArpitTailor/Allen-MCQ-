@@ -1,0 +1,25 @@
+# Python & Testing
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+backend/.pytest_cache/
+.venv/
+venv/
+
+# Secrets & Environment Variables
+.env
+backend/.env
+frontend/.env
+
+# Frontend Dependencies & Build Artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Uploaded PDFs (do not commit copyrighted textbooks or user uploads)
+backend/uploads/*.pdf
+!backend/uploads/.gitkeep
+
+# Tooling / Snapshots
+.snapshots/
+*.log

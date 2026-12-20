@@ -1,0 +1,25 @@
+{
+  "name": "Allen's Keynotes AI MCQ Practice",
+  "short_name": "Allen's MCQ",
+  "description": "AI-powered unlimited homeopathy MCQ practice from Allen's Keynotes with instant feedback and textbook explanations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F2A4A",
+  "theme_color": "#0F2A4A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
