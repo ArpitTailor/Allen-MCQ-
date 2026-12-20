@@ -23,3 +23,4 @@ backend/uploads/*.pdf
 # Tooling / Snapshots
 .snapshots/
 *.log
+
